@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Von Hancken</title>
+
+<style>
+
+:root{
+    --paper:#f7f4ee;
+    --ink:#242424;
+    --muted:#6a6a6a;
+    --blue:#3d5ea8;
+    --gold:#b89b57;
+    --line:#d8d2c8;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:Georgia,"Times New Roman",serif;
+    line-height:1.8;
+}
+
+.container{
+    max-width:850px;
+    margin:auto;
+    padding:60px 28px 100px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.hero h1{
+    font-size:3.6rem;
+    font-weight:400;
+    letter-spacing:0.05em;
+    margin:0;
+}
+
+.hero-line{
+    width:120px;
+    height:2px;
+    background:var(--gold);
+    margin:24px auto;
+}
+
+.artist{
+    color:var(--muted);
+    font-size:1.1rem;
+    letter-spacing:0.04em;
+}
+
+.plaque{
+    background:rgba(255,255,255,0.45);
+    border-left:4px solid var(--gold);
+    padding:28px 32px;
+    margin-bottom:60px;
+}
+
+.plaque p{
+    margin:.5rem 0;
+}
+
+section{
+    margin-bottom:70px;
+}
+
+h2{
+    font-size:1.55rem;
+    font-weight:400;
+    margin-bottom:20px;
+    color:var(--blue);
+}
+
+p{
+    font-size:1.08rem;
+}
+
+.quote{
+    border-left:3px solid var(--blue);
+    padding-left:20px;
+    font-style:italic;
+    margin:30px 0;
+    color:#505050;
+}
+
+.questions{
+    display:grid;
+    gap:16px;
+}
+
+.question{
+    padding:18px 20px;
+    border:1px solid var(--line);
+    background:rgba(255,255,255,0.35);
+    transition:.2s;
+}
+
+.question:hover{
+    background:rgba(255,255,255,0.65);
+}
+
+footer{
+    margin-top:90px;
+    padding-top:25px;
+    border-top:1px solid var(--line);
+    text-align:center;
+    color:var(--muted);
+    font-size:.95rem;
+}
+
+.small{
+    color:var(--muted);
+    font-size:.95rem;
+}
+
+@media(max-width:700px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    p{
+        font-size:1rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+    <h1>Von Hancken</h1>
+
+    <div class="hero-line"></div>
+
+    <div class="artist">
+        Carl Fredrik Reuterswärd
+    </div>
+
+</div>
+
+<div class="plaque">
+
+    <p><strong>Von Hancken (3 akt 2:a scenen)</strong></p>
+
+    <p>1965</p>
+
+    <p class="small">
+        Teos viittaa oopperan <em>Herr von Hancken</em> kolmannen näytöksen toiseen kohtaukseen.
+    </p>
+
+    <p class="small">
+        Musiikki Karl-Birger Blomdahl<br>
+        Libretto Erik Lindegren<br>
+        Lavastus ja puvustus Carl Fredrik Reuterswärd
+    </p>
+
+    <p class="small">
+        Ooppera perustuu Hjalmar Bergmanin romaaniin
+        <em>Herr von Hancken</em>.
+    </p>
+
+</div>
+
+<section>
+
+<h2>Oopperasta</h2>
+
+<p>
+<em>Herr von Hancken</em> on historiallinen satiiri, jonka tapahtumat sijoittuvat
+1800-luvun alun Suomeen aikana, jolloin Suomi kuului vielä Ruotsiin.
+</p>
+
+<p>
+Oopperan päähenkilö on kapteeni Adolf von Hancken, kunnianhimoinen mutta hyväntahtoinen aatelismies,
+joka uskoo olevansa tarkoitettu johonkin suurempaan kuin tavalliseen elämään.
+Hän tavoittelee kuninkaan suosiota, suuria tekoja ja merkittävää paikkaa historiassa,
+vaikka ei aina itsekään tunnu tietävän, mikä hänen varsinainen tehtävänsä tai
+kutsumuksensa on.
+</p>
+
+<p>
+Von Hanckenin ympärillä liikkuu aatelisia, virkamiehiä, kylpylävieraita, uskonnollisia
+herättäjiä ja erilaisia juonittelijoita. Teos yhdistelee komediaa, yhteiskunnallista
+satiiria, poliittista farssia ja vakavampia kysymyksiä vallasta, vapaudesta,
+kunnianhimosta ja ihmisen omasta paikasta maailmassa.
+</p>
+
+</section>
+
+<section>
+
+<h2>Mitä nimikkokohtauksessa tapahtuu?</h2>
+
+<p>
+Kohtauksen alussa von Hancken odottaa seurueineen kuninkaan saapumista.
+Kuninkaan kunniaksi on valmisteltu näyttävä vastaanotto, juhlia sekä ilotulitus,
+ja tunnelma on toiveikas sekä odottava.
+</p>
+
+<p>
+Tilanne muuttuu vähitellen sekasorroksi. Paikalle saapuu viranomaisia, jotka
+alkavat syyttää von Hanckenia ja hänen lähipiiriään erilaisista rikkomuksista.
+Samalla paikalle kerääntynyt väkijoukko muuttuu yhä levottomammaksi.
+</p>
+
+<p>
+Lopulta selviää, ettei kuningas ole lainkaan tulossa.
+Von Hancken kokee tulleensa petetyksi.
+Hänen uskollisuutensa kruunua kohtaan muuttuu ensin pettymykseksi ja
+sitten avoimeksi vastarinnaksi.
+</p>
+
+<p>
+Kohtauksen loppupuolella hän julistaa Iglingen ympäristön vapaaksi tasavallaksi
+ja vannoo puolustavansa vapautta tyranniaa vastaan.
+Juhlan tunnelma muuttuu vallankumoukselliseksi hurmokseksi.
+</p>
+
+<div class="quote">
+"Minä teen itsestäni pelätyn."
+</div>
+
+</section>
+
+<section>
+
+<h2>Kysymyksiä teoksen äärellä</h2>
+
+<div class="questions">
+
+<div class="question">
+Miltä teoksen liike näyttää?
+</div>
+
+<div class="question">
+Mitä kohtauksen tunnetiloja teos voisi kuvata?
+</div>
+
+<div class="question">
+Mitä sininen väri voisi merkitä tässä yhteydessä?
+</div>
+
+<div class="question">
+Entä musta?
+</div>
+
+<div class="question">
+Miten tulkitset pitkän tumman viivan?
+</div>
+
+<div class="question">
+Näkyykö teoksessa enemmän juhlaa vai kapinaa?
+</div>
+
+<div class="question">
+Voisivatko keltaiset ja oranssit pisteet liittyä kohtauksessa mainittuun ilotulitukseen?
+</div>
+
+<div class="question">
+Jos kohtauksen päähenkilö muuttuu uskollisesta alamaisesta kapinalliseksi, näkyykö tällainen muutos myös teoksessa?
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+Carl Fredrik Reuterswärd · <em>Von Hancken (3 akt 2:a scenen)</em> · 1965
+
+</footer>
+
+</div>
+
+</body>
+</html>
