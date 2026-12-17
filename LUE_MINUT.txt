@@ -1,0 +1,1 @@
+Julkaise kaikki paketin tiedostot GitHub-repositorion juureen. Mukana ovat nyt libreton sivut 74–84 oikeassa järjestyksessä.
